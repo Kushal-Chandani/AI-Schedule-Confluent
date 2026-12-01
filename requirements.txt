@@ -1,0 +1,7 @@
+streamlit>=1.40
+pandas>=2.2
+plotly>=5.22
+pydantic>=2.7
+python-dotenv>=1.0
+google-genai>=1.75
+confluent-kafka[json,schemaregistry]>=2.6

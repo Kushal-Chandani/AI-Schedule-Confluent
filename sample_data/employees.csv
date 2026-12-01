@@ -1,0 +1,16 @@
+name,roles,hourly_rate,max_hours,min_hours,preferred_shifts,Mon,Tue,Wed,Thu,Fri,Sat,Sun
+Maria Rossi,Manager;Server,24,40,32,Dinner,any,any,any,any,any,off,any
+James Okafor,Manager,25,40,30,Lunch,any,any,off,any,any,any,off
+Lena Fischer,Chef;Cook,22,40,32,Dinner,15:00-23:30,15:00-23:30,off,15:00-23:30,15:00-23:30,15:00-23:30,15:00-23:30
+Tom Becker,Cook,17,40,24,Lunch,any,any,any,any,off,any,any
+Aisha Khan,Cook;Dishwasher,16,32,16,,any,off,any,any,any,any,off
+Lucas Martin,Server;Bartender,15,38,24,Dinner,16:00-23:30,16:00-23:30,16:00-23:30,off,16:00-23:30,any,any
+Sofia Petrova,Server,14.5,30,16,Lunch,09:00-17:00,09:00-17:00,09:00-17:00,09:00-17:00,off,09:00-17:00,09:00-17:00
+Noah Schmidt,Server,14,24,12,Dinner,off,any,any,any,any,any,off
+Emma Dubois,Server;Bartender,15,35,20,,any,any,off,any,any,any,any
+Ben Carter,Dishwasher,13,40,24,,any,any,any,any,any,off,any
+Chloe Nguyen,Server,14,20,0,Lunch,off,off,any,any,any,any,any
+Omar Haddad,Bartender;Server,15.5,30,16,Dinner,off,any,any,any,any,any,any
+Hannah Weber,Chef;Cook,21,40,24,Dinner,off,off,any,any,any,any,any
+Mia Wong,Server;Bartender,14,32,16,Dinner,any,any,any,off,any,any,any
+Leo Costa,Cook;Dishwasher,15,32,16,Lunch,any,any,any,any,any,any,off
